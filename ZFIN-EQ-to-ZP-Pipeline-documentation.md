@@ -7,7 +7,7 @@ The pipeline comprises the following components:
 The pipeline can be executed by:
 * In your terminal, navigate to `zebrafish-phenotype-ontology/src/curation`
 * Run `sh zp_pipeline.sh`. This script runs the following make commands:
-  * # python3 ../scripts/zp_annotation_to_id_map.py id_map.tsv <----- THIS IS TO INITIALISE ZP FROM SCRATCH. DO NOT UNCOMMENT UNLESS YOU WANT TO BREAK CURRENT ZP$
+  * `# python3 ../scripts/zp_annotation_to_id_map.py id_map.tsv` <----- THIS IS TO INITIALISE ZP FROM SCRATCH. DO NOT UNCOMMENT UNLESS YOU WANT TO BREAK CURRENT ZP
   * make reserved_iris.txt
   * `python3 ../scripts/zp_update_id_map.py id_map.tsv deprecated_id_map.tsv reserved_iris.txt 100000`: Updating the ZFIN-EQ to ZP mapping
   * `python3 ../scripts/zp_dosdp.py id_map.tsv ../patterns/data/auto pattern_assignments.txt`: Mapping the ZFIN-EQ to DOSDP patterns 
